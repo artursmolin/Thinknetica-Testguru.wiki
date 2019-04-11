@@ -1,1 +1,1 @@
-![](https://github.com/drujok/Rails/blob/master/Untitled%20Diagram22.jpg)
+![](https://github.com/drujok/Rails/blob/master/Untitled%20Diagram.jpg)
